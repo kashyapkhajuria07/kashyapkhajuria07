@@ -1,6 +1,6 @@
 # Hi, I'm Kashyap Khajuria 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI-driven+builder+%E2%80%A2+CSE+Undergrad+%E2%80%A2+Problem+Solver+%E2%80%A2+Human-Centered+Thinker)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D421F7&width=435&lines=AI-driven+builder+%E2%80%A2+CSE+Undergrad+;Problem+Solver+%E2%80%A2+Human-Centered+)](https://git.io/typing-svg)
 
 > "I’m interested in building systems that don’t just respond — they understand."
 
