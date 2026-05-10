@@ -178,20 +178,7 @@ But honestly? That’s probably the fun part.
 
 ---
 
-## 📌 GitHub Stats
 
-```md
-Add GitHub stats cards here using:
-https://github.com/anuraghazra/github-readme-stats
-```
-
-Suggested additions:
-
-* GitHub Stats
-* Contribution Streak
-* Top Languages
-* Visitor Counter
-* Spotify / Coding Activity Widgets
 
 ---
 
