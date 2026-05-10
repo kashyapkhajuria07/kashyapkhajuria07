@@ -5,6 +5,13 @@
 > "I’m interested in building systems that don’t just respond — they understand."
 
 ---
+## 👀 Visitor Counter
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kashyapkhajuria07&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+---
 
 ## 🚀 About Me
 
